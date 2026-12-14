@@ -1,0 +1,5 @@
+# Private learning data should live outside the distributed repository.
+courses/
+kurs/
+learning-data/
+.env
